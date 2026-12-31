@@ -2,7 +2,7 @@
 
 🪳 **Cockroach Cyber** · Developed by Usman Balouch
 
-A public catalog for the 74,000+ Claude Skills library found online, so anyone can find, check and use skills safely — without copying or scraping the whole library.
+A public catalog + gradual batch copy of MIT/Apache-licensed Claude Skills, so anyone can find, check and use skills safely. Skills are copied batch by batch only where the licence allows it, with licence notices and original credit preserved. The whole 74,000+ library is not scraped.
 
 ## The library
 
@@ -29,7 +29,7 @@ Full category notes: see [CATALOG.md](CATALOG.md)
 3. Skills are scanned by software before listing, but a scan can miss things. **That is not a guarantee every skill is safe.**
 4. Some skills include programs Claude may run on your computer. **Read a skill's files before installing it**, and never use an unchecked skill on private data, passwords or API keys.
 5. **Check each skill's licence** before using it in client or commercial work.
-6. This repo is a catalog only. The skills themselves stay with their original authors — nothing here is copied, scraped or resold.
+6. Copied skills keep their original authors and licences — see each skill folder's LICENSE and SOURCE.md. Nothing is resold as our own.
 
 ## How to use a skill safely
 
@@ -50,3 +50,11 @@ Cockroach Cyber also keeps a locally collected, open-licence skills library (121
 - GitHub: https://github.com/usmanbalouch2762
 
 © 2026 Usman Balouch · Cockroach Cyber · Pakistan
+
+
+## Batch copying (started 2026-12-31)
+
+- **Batch 001:** 35 skills — 17 MIT (charlie947/social-media-skills) + 18 Apache-2.0 (anthropics/skills, per-folder LICENSE.txt verified). List: [batches/batch-001.md](batches/batch-001.md)
+- Method: licence verified first, Markdown/text files copied unchanged, licence file + SOURCE.md credit in every folder, no scripts executed. Non-text/script files are listed as excluded in each SOURCE.md for a later checked batch.
+- Skipped: any skill with no licence file or unclear/non-commercial terms (e.g. anthropics doc-coauthoring had no LICENSE.txt).
+- Next batches continue the same way over the coming weeks. 74,000 skills will not all be copyable — only MIT/Apache (or similar permissive) ones with preserved notices.
