@@ -1,0 +1,849 @@
+{
+  "batch": 1,
+  "date": "2026-12-31",
+  "count": 35,
+  "skills": [
+    {
+      "skill": "analytics-dashboard",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/analytics-dashboard",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/analytics-dashboard"
+    },
+    {
+      "skill": "content-matrix",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/content-matrix",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/content-matrix"
+    },
+    {
+      "skill": "gemini-carousel",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/gemini-carousel",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/gemini-carousel"
+    },
+    {
+      "skill": "gemini-infographic",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/gemini-infographic",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/gemini-infographic"
+    },
+    {
+      "skill": "graphic-designer",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/graphic-designer",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/graphic-designer"
+    },
+    {
+      "skill": "hook-generator",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/hook-generator",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/hook-generator"
+    },
+    {
+      "skill": "newsletter-voice",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/newsletter-voice",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/archetypes.md"
+      ],
+      "dest": "skills/charlie947-social-media/newsletter-voice"
+    },
+    {
+      "skill": "niche-research",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/niche-research",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/niche-research"
+    },
+    {
+      "skill": "pinned-comment",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/pinned-comment",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/pinned-comment"
+    },
+    {
+      "skill": "post-formatter",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/post-formatter",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/post-formatter"
+    },
+    {
+      "skill": "post-scorer",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/post-scorer",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/post-scorer"
+    },
+    {
+      "skill": "post-writer",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/post-writer",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/post-writer"
+    },
+    {
+      "skill": "profile-optimizer",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/profile-optimizer",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/profile-optimizer"
+    },
+    {
+      "skill": "quote-post",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/quote-post",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/quote-post"
+    },
+    {
+      "skill": "reels-scripting",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/reels-scripting",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/reels-scripting"
+    },
+    {
+      "skill": "voice-builder",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/voice-builder",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/sample-content.md"
+      ],
+      "dest": "skills/charlie947-social-media/voice-builder"
+    },
+    {
+      "skill": "youtube-thumbnail",
+      "source_repo": "charlie947/social-media-skills",
+      "source_path": "skills/youtube-thumbnail",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "dest": "skills/charlie947-social-media/youtube-thumbnail"
+    },
+    {
+      "skill": "academy-guide",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/academy-guide",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [],
+      "dest": "skills/anthropics/academy-guide"
+    },
+    {
+      "skill": "algorithmic-art",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/algorithmic-art",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "templates/generator_template.js",
+        "templates/viewer.html"
+      ],
+      "dest": "skills/anthropics/algorithmic-art"
+    },
+    {
+      "skill": "brand-guidelines",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/brand-guidelines",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [],
+      "dest": "skills/anthropics/brand-guidelines"
+    },
+    {
+      "skill": "canvas-design",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/canvas-design",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "canvas-fonts/ArsenalSC-OFL.txt",
+        "canvas-fonts/BigShoulders-OFL.txt",
+        "canvas-fonts/Boldonse-OFL.txt",
+        "canvas-fonts/BricolageGrotesque-OFL.txt",
+        "canvas-fonts/CrimsonPro-OFL.txt",
+        "canvas-fonts/DMMono-OFL.txt",
+        "canvas-fonts/EricaOne-OFL.txt",
+        "canvas-fonts/GeistMono-OFL.txt",
+        "canvas-fonts/Gloock-OFL.txt",
+        "canvas-fonts/IBMPlexMono-OFL.txt",
+        "canvas-fonts/InstrumentSans-OFL.txt",
+        "canvas-fonts/Italiana-OFL.txt",
+        "canvas-fonts/JetBrainsMono-OFL.txt",
+        "canvas-fonts/Jura-OFL.txt",
+        "canvas-fonts/LibreBaskerville-OFL.txt",
+        "canvas-fonts/Lora-OFL.txt",
+        "canvas-fonts/NationalPark-OFL.txt",
+        "canvas-fonts/NothingYouCouldDo-OFL.txt",
+        "canvas-fonts/Outfit-OFL.txt",
+        "canvas-fonts/PixelifySans-OFL.txt",
+        "canvas-fonts/PoiretOne-OFL.txt",
+        "canvas-fonts/RedHatMono-OFL.txt",
+        "canvas-fonts/Silkscreen-OFL.txt",
+        "canvas-fonts/SmoochSans-OFL.txt",
+        "canvas-fonts/Tektur-OFL.txt",
+        "canvas-fonts/WorkSans-OFL.txt",
+        "canvas-fonts/YoungSerif-OFL.txt"
+      ],
+      "excluded_non_text": [
+        "canvas-fonts/ArsenalSC-Regular.ttf",
+        "canvas-fonts/BigShoulders-Bold.ttf",
+        "canvas-fonts/BigShoulders-Regular.ttf",
+        "canvas-fonts/Boldonse-Regular.ttf",
+        "canvas-fonts/BricolageGrotesque-Bold.ttf",
+        "canvas-fonts/BricolageGrotesque-Regular.ttf",
+        "canvas-fonts/CrimsonPro-Bold.ttf",
+        "canvas-fonts/CrimsonPro-Italic.ttf",
+        "canvas-fonts/CrimsonPro-Regular.ttf",
+        "canvas-fonts/DMMono-Regular.ttf",
+        "canvas-fonts/EricaOne-Regular.ttf",
+        "canvas-fonts/GeistMono-Bold.ttf",
+        "canvas-fonts/GeistMono-Regular.ttf",
+        "canvas-fonts/Gloock-Regular.ttf",
+        "canvas-fonts/IBMPlexMono-Bold.ttf",
+        "canvas-fonts/IBMPlexMono-Regular.ttf",
+        "canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "canvas-fonts/InstrumentSans-Bold.ttf",
+        "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "canvas-fonts/InstrumentSans-Italic.ttf",
+        "canvas-fonts/InstrumentSans-Regular.ttf",
+        "canvas-fonts/InstrumentSerif-Italic.ttf",
+        "canvas-fonts/InstrumentSerif-Regular.ttf",
+        "canvas-fonts/Italiana-Regular.ttf",
+        "canvas-fonts/JetBrainsMono-Bold.ttf",
+        "canvas-fonts/JetBrainsMono-Regular.ttf",
+        "canvas-fonts/Jura-Light.ttf",
+        "canvas-fonts/Jura-Medium.ttf",
+        "canvas-fonts/LibreBaskerville-Regular.ttf",
+        "canvas-fonts/Lora-Bold.ttf",
+        "canvas-fonts/Lora-BoldItalic.ttf",
+        "canvas-fonts/Lora-Italic.ttf",
+        "canvas-fonts/Lora-Regular.ttf",
+        "canvas-fonts/NationalPark-Bold.ttf",
+        "canvas-fonts/NationalPark-Regular.ttf",
+        "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+        "canvas-fonts/Outfit-Bold.ttf",
+        "canvas-fonts/Outfit-Regular.ttf",
+        "canvas-fonts/PixelifySans-Medium.ttf",
+        "canvas-fonts/PoiretOne-Regular.ttf",
+        "canvas-fonts/RedHatMono-Bold.ttf",
+        "canvas-fonts/RedHatMono-Regular.ttf",
+        "canvas-fonts/Silkscreen-Regular.ttf",
+        "canvas-fonts/SmoochSans-Medium.ttf",
+        "canvas-fonts/Tektur-Medium.ttf",
+        "canvas-fonts/Tektur-Regular.ttf",
+        "canvas-fonts/WorkSans-Bold.ttf",
+        "canvas-fonts/WorkSans-BoldItalic.ttf",
+        "canvas-fonts/WorkSans-Italic.ttf",
+        "canvas-fonts/WorkSans-Regular.ttf",
+        "canvas-fonts/YoungSerif-Regular.ttf"
+      ],
+      "dest": "skills/anthropics/canvas-design"
+    },
+    {
+      "skill": "claude-api",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/claude-api",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "csharp/claude-api/README.md",
+        "csharp/claude-api/batches.md",
+        "csharp/claude-api/content-and-headers.md",
+        "csharp/claude-api/files-api.md",
+        "csharp/claude-api/opentelemetry.md",
+        "csharp/claude-api/streaming.md",
+        "csharp/claude-api/tool-use.md",
+        "csharp/managed-agents/README.md",
+        "curl/examples.md",
+        "curl/managed-agents.md",
+        "go/claude-api/README.md",
+        "go/claude-api/batches.md",
+        "go/claude-api/files-api.md",
+        "go/claude-api/opentelemetry.md",
+        "go/claude-api/streaming.md",
+        "go/claude-api/tool-use.md",
+        "go/managed-agents/README.md",
+        "java/claude-api/README.md",
+        "java/claude-api/batches.md",
+        "java/claude-api/files-api.md",
+        "java/claude-api/opentelemetry.md",
+        "java/claude-api/streaming.md",
+        "java/claude-api/tool-use.md",
+        "java/managed-agents/README.md",
+        "php/claude-api/README.md",
+        "php/claude-api/batches.md",
+        "php/claude-api/client-options.md",
+        "php/claude-api/files-api.md",
+        "php/claude-api/opentelemetry.md",
+        "php/claude-api/streaming.md",
+        "php/claude-api/tool-use.md",
+        "php/managed-agents/README.md",
+        "python/claude-api/README.md",
+        "python/claude-api/batches.md",
+        "python/claude-api/files-api.md",
+        "python/claude-api/opentelemetry.md",
+        "python/claude-api/sdk-upgrade.md",
+        "python/claude-api/streaming.md",
+        "python/claude-api/tool-use.md",
+        "python/managed-agents/README.md",
+        "ruby/claude-api/README.md",
+        "ruby/claude-api/batches.md",
+        "ruby/claude-api/files-api.md",
+        "ruby/claude-api/opentelemetry.md",
+        "ruby/claude-api/streaming.md",
+        "ruby/claude-api/tool-use.md",
+        "ruby/managed-agents/README.md",
+        "rust/claude-api/README.md",
+        "rust/claude-api/batches.md",
+        "rust/claude-api/files-api.md",
+        "rust/claude-api/streaming.md",
+        "rust/claude-api/tool-use.md",
+        "rust/managed-agents/README.md",
+        "shared/admin-api.md",
+        "shared/agent-design.md",
+        "shared/anthropic-cli.md",
+        "shared/api-version-migration.md",
+        "shared/async-tools.md",
+        "shared/beta-header-migration.md",
+        "shared/claude-platform-on-aws.md",
+        "shared/cost-optimization.md",
+        "shared/error-codes.md",
+        "shared/evals/build-eval.md",
+        "shared/evals/cost-hillclimb.md",
+        "shared/evals/eval-audit.md",
+        "shared/evals/eval-hillclimb.md",
+        "shared/evals/report/SCHEMA.md",
+        "shared/google-cloud-anthropic-managed.md",
+        "shared/harness-audit.md",
+        "shared/latency-optimization.md",
+        "shared/latency-optimization/levers.md",
+        "shared/latency-optimization/measuring.md",
+        "shared/latency-optimization/search.md",
+        "shared/live-sources.md",
+        "shared/managed-agents-api-reference.md",
+        "shared/managed-agents-async-tools.md",
+        "shared/managed-agents-client-patterns.md",
+        "shared/managed-agents-core.md",
+        "shared/managed-agents-environments.md",
+        "shared/managed-agents-events.md",
+        "shared/managed-agents-memory.md",
+        "shared/managed-agents-multiagent.md",
+        "shared/managed-agents-onboarding-from-quickstart.md",
+        "shared/managed-agents-onboarding-from-url.md",
+        "shared/managed-agents-onboarding.md",
+        "shared/managed-agents-outcomes.md",
+        "shared/managed-agents-overview.md",
+        "shared/managed-agents-quickstarts/bug-hunter.md",
+        "shared/managed-agents-quickstarts/contract-tracker.md",
+        "shared/managed-agents-quickstarts/data-analyst.md",
+        "shared/managed-agents-quickstarts/deep-researcher.md",
+        "shared/managed-agents-quickstarts/field-monitor.md",
+        "shared/managed-agents-quickstarts/incident-commander.md",
+        "shared/managed-agents-quickstarts/sprint-retro-facilitator.md",
+        "shared/managed-agents-quickstarts/stock-watchlist-scanner.md",
+        "shared/managed-agents-quickstarts/structured-extractor.md",
+        "shared/managed-agents-quickstarts/support-agent.md",
+        "shared/managed-agents-quickstarts/support-to-eng-escalator.md",
+        "shared/managed-agents-quickstarts/video-explainer-maker.md",
+        "shared/managed-agents-scheduled-deployments.md",
+        "shared/managed-agents-self-hosted-sandboxes.md",
+        "shared/managed-agents-tools.md",
+        "shared/managed-agents-webhooks.md",
+        "shared/message-threads.md",
+        "shared/model-migration.md",
+        "shared/models.md",
+        "shared/opentelemetry.md",
+        "shared/platform-availability.md",
+        "shared/preserved-thinking-migration.md",
+        "shared/preserved-thinking-migration/causes.md",
+        "shared/prompt-audit.md",
+        "shared/prompt-caching.md",
+        "shared/terraform.md",
+        "shared/token-counting.md",
+        "shared/tool-use-concepts.md",
+        "shared/user-profiles.md",
+        "shared/vision-coordinates.md",
+        "typescript/claude-api/README.md",
+        "typescript/claude-api/batches.md",
+        "typescript/claude-api/files-api.md",
+        "typescript/claude-api/opentelemetry.md",
+        "typescript/claude-api/streaming.md",
+        "typescript/claude-api/tool-use.md",
+        "typescript/managed-agents/README.md"
+      ],
+      "excluded_non_text": [
+        "shared/evals/report/build-report-lite.mjs",
+        "shared/evals/report/runner-scaffold.mjs",
+        "shared/latency-optimization/latency_probe.py",
+        "shared/preserved-thinking-migration/drop_block_probe.py",
+        "shared/preserved-thinking-migration/prefix_diff.py",
+        "shared/user-profiles/profile_check.py"
+      ],
+      "dest": "skills/anthropics/claude-api"
+    },
+    {
+      "skill": "discernment-nudge",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/discernment-nudge",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [],
+      "dest": "skills/anthropics/discernment-nudge"
+    },
+    {
+      "skill": "docx",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/docx",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "scripts/__init__.py",
+        "scripts/accept_changes.py",
+        "scripts/comment.py",
+        "scripts/merge_runs.py",
+        "scripts/office/helpers/__init__.py",
+        "scripts/office/helpers/pptx_chart.py",
+        "scripts/office/helpers/pptx_slide.py",
+        "scripts/office/helpers/pptx_theme.py",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+        "scripts/office/schemas/mce/mc.xsd",
+        "scripts/office/schemas/microsoft/wml-2010.xsd",
+        "scripts/office/schemas/microsoft/wml-2012.xsd",
+        "scripts/office/schemas/microsoft/wml-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+        "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+        "scripts/office/soffice.py",
+        "scripts/office/validate.py",
+        "scripts/office/validators/__init__.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py",
+        "scripts/office/validators/pptx.py",
+        "scripts/office/validators/redlining.py",
+        "scripts/templates/comments.xml",
+        "scripts/templates/commentsExtended.xml",
+        "scripts/templates/commentsExtensible.xml",
+        "scripts/templates/commentsIds.xml",
+        "scripts/templates/people.xml"
+      ],
+      "dest": "skills/anthropics/docx"
+    },
+    {
+      "skill": "frontend-design",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/frontend-design",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [],
+      "dest": "skills/anthropics/frontend-design"
+    },
+    {
+      "skill": "internal-comms",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/internal-comms",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "examples/3p-updates.md",
+        "examples/company-newsletter.md",
+        "examples/faq-answers.md",
+        "examples/general-comms.md"
+      ],
+      "excluded_non_text": [],
+      "dest": "skills/anthropics/internal-comms"
+    },
+    {
+      "skill": "mcp-builder",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/mcp-builder",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "reference/evaluation.md",
+        "reference/mcp_best_practices.md",
+        "reference/node_mcp_server.md",
+        "reference/node_mcp_server_v2.md",
+        "reference/python_mcp_server.md",
+        "scripts/requirements.txt"
+      ],
+      "excluded_non_text": [
+        "scripts/connections.py",
+        "scripts/evaluation.py",
+        "scripts/example_evaluation.xml"
+      ],
+      "dest": "skills/anthropics/mcp-builder"
+    },
+    {
+      "skill": "pdf",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/pdf",
+      "licence": "Apache-2.0",
+      "files": [
+        "FORMS.md",
+        "LICENSE.txt",
+        "REFERENCE.md",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "scripts/check_bounding_boxes.py",
+        "scripts/check_fillable_fields.py",
+        "scripts/convert_pdf_to_images.py",
+        "scripts/create_validation_image.py",
+        "scripts/extract_form_field_info.py",
+        "scripts/extract_form_structure.py",
+        "scripts/fill_fillable_fields.py",
+        "scripts/fill_pdf_form_with_annotations.py"
+      ],
+      "dest": "skills/anthropics/pdf"
+    },
+    {
+      "skill": "pptx",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/pptx",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "scripts/__init__.py",
+        "scripts/add_slide.py",
+        "scripts/apply_theme.js",
+        "scripts/clean.py",
+        "scripts/office/helpers/__init__.py",
+        "scripts/office/helpers/pptx_chart.py",
+        "scripts/office/helpers/pptx_slide.py",
+        "scripts/office/helpers/pptx_theme.py",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+        "scripts/office/schemas/mce/mc.xsd",
+        "scripts/office/schemas/microsoft/wml-2010.xsd",
+        "scripts/office/schemas/microsoft/wml-2012.xsd",
+        "scripts/office/schemas/microsoft/wml-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+        "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+        "scripts/office/soffice.py",
+        "scripts/office/validate.py",
+        "scripts/office/validators/__init__.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py",
+        "scripts/office/validators/pptx.py",
+        "scripts/office/validators/redlining.py",
+        "scripts/slide_text.py",
+        "scripts/thumbnail.py"
+      ],
+      "dest": "skills/anthropics/pptx"
+    },
+    {
+      "skill": "skill-creator",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/skill-creator",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "agents/analyzer.md",
+        "agents/comparator.md",
+        "agents/grader.md",
+        "references/schemas.md"
+      ],
+      "excluded_non_text": [
+        "assets/eval_review.html",
+        "eval-viewer/generate_review.py",
+        "eval-viewer/viewer.html",
+        "scripts/__init__.py",
+        "scripts/aggregate_benchmark.py",
+        "scripts/generate_report.py",
+        "scripts/improve_description.py",
+        "scripts/package_skill.py",
+        "scripts/quick_validate.py",
+        "scripts/run_eval.py",
+        "scripts/run_loop.py",
+        "scripts/utils.py"
+      ],
+      "dest": "skills/anthropics/skill-creator"
+    },
+    {
+      "skill": "slack-gif-creator",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/slack-gif-creator",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "requirements.txt"
+      ],
+      "excluded_non_text": [
+        "core/easing.py",
+        "core/frame_composer.py",
+        "core/gif_builder.py",
+        "core/validators.py"
+      ],
+      "dest": "skills/anthropics/slack-gif-creator"
+    },
+    {
+      "skill": "theme-factory",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/theme-factory",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "themes/arctic-frost.md",
+        "themes/botanical-garden.md",
+        "themes/desert-rose.md",
+        "themes/forest-canopy.md",
+        "themes/golden-hour.md",
+        "themes/midnight-galaxy.md",
+        "themes/modern-minimalist.md",
+        "themes/ocean-depths.md",
+        "themes/sunset-boulevard.md",
+        "themes/tech-innovation.md"
+      ],
+      "excluded_non_text": [
+        "theme-showcase.pdf"
+      ],
+      "dest": "skills/anthropics/theme-factory"
+    },
+    {
+      "skill": "web-artifacts-builder",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/web-artifacts-builder",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "scripts/bundle-artifact.sh",
+        "scripts/init-artifact.sh",
+        "scripts/shadcn-components.tar.gz"
+      ],
+      "dest": "skills/anthropics/web-artifacts-builder"
+    },
+    {
+      "skill": "webapp-testing",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/webapp-testing",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "examples/console_logging.py",
+        "examples/element_discovery.py",
+        "examples/static_html_automation.py",
+        "scripts/with_server.py"
+      ],
+      "dest": "skills/anthropics/webapp-testing"
+    },
+    {
+      "skill": "xlsx",
+      "source_repo": "anthropics/skills",
+      "source_path": "skills/xlsx",
+      "licence": "Apache-2.0",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "excluded_non_text": [
+        "scripts/office/helpers/__init__.py",
+        "scripts/office/helpers/pptx_chart.py",
+        "scripts/office/helpers/pptx_slide.py",
+        "scripts/office/helpers/pptx_theme.py",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+        "scripts/office/schemas/mce/mc.xsd",
+        "scripts/office/schemas/microsoft/wml-2010.xsd",
+        "scripts/office/schemas/microsoft/wml-2012.xsd",
+        "scripts/office/schemas/microsoft/wml-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+        "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+        "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+        "scripts/office/soffice.py",
+        "scripts/office/validate.py",
+        "scripts/office/validators/__init__.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py",
+        "scripts/office/validators/pptx.py",
+        "scripts/office/validators/redlining.py",
+        "scripts/recalc.py"
+      ],
+      "dest": "skills/anthropics/xlsx"
+    }
+  ]
+}
