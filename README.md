@@ -55,6 +55,7 @@ Cockroach Cyber also keeps a locally collected, open-licence skills library (121
 ## Batch copying (started 2026-12-31)
 
 - **Batch 001:** 35 skills — 17 MIT (charlie947/social-media-skills) + 18 Apache-2.0 (anthropics/skills, per-folder LICENSE.txt verified). List: [batches/batch-001.md](batches/batch-001.md)
+- **Batch 002:** 35 MIT skills — 15 obra/superpowers + 8 greensock/gsap-skills + 12 coreyhaines31/marketingskills. List: [batches/batch-002.md](batches/batch-002.md). Cumulative: 70 skills.
 - Method: licence verified first, Markdown/text files copied unchanged, licence file + SOURCE.md credit in every folder, no scripts executed. Non-text/script files are listed as excluded in each SOURCE.md for a later checked batch.
 - Skipped: any skill with no licence file or unclear/non-commercial terms (e.g. anthropics doc-coauthoring had no LICENSE.txt).
 - Next batches continue the same way over the coming weeks. 74,000 skills will not all be copyable — only MIT/Apache (or similar permissive) ones with preserved notices.
