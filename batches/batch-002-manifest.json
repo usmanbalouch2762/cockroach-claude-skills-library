@@ -1,0 +1,570 @@
+{
+  "batch": 2,
+  "date": "2027-01-01",
+  "count": 35,
+  "skills": [
+    {
+      "skill": "brainstorming",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/brainstorming",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "builder-check-prompt.md",
+        "visual-companion.md"
+      ],
+      "excluded": [
+        "scripts/frame-template.html",
+        "scripts/helper.js",
+        "scripts/server.cjs",
+        "scripts/start-server.sh",
+        "scripts/stop-server.sh"
+      ],
+      "dest": "skills/obra-superpowers/brainstorming"
+    },
+    {
+      "skill": "diagnosing-superpowers",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/diagnosing-superpowers",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "prompts/analyst-common.md",
+        "prompts/cost-and-time.md",
+        "prompts/plan-adherence.md",
+        "prompts/quality-evidence.md",
+        "prompts/repeated-work.md",
+        "prompts/request-conflicts.md",
+        "prompts/scrub-audit.md",
+        "prompts/scrub.md",
+        "prompts/similar-session.md",
+        "prompts/skill-timeline.md",
+        "prompts/stumbles.md",
+        "references/context-safety.md",
+        "references/github-issues.md",
+        "references/redaction-policy.md",
+        "references/session-discovery.md",
+        "templates/bundle-README.md",
+        "templates/case.md",
+        "templates/issue.md",
+        "templates/report.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/diagnosing-superpowers"
+    },
+    {
+      "skill": "dispatching-parallel-agents",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/dispatching-parallel-agents",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/dispatching-parallel-agents"
+    },
+    {
+      "skill": "executing-plans",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/executing-plans",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [
+        "scripts/task-done",
+        "scripts/task-start"
+      ],
+      "dest": "skills/obra-superpowers/executing-plans"
+    },
+    {
+      "skill": "finishing-a-development-branch",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/finishing-a-development-branch",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/finishing-a-development-branch"
+    },
+    {
+      "skill": "receiving-code-review",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/receiving-code-review",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/receiving-code-review"
+    },
+    {
+      "skill": "requesting-code-review",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/requesting-code-review",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "code-reviewer.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/requesting-code-review"
+    },
+    {
+      "skill": "subagent-driven-development",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/subagent-driven-development",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "implementer-prompt.md",
+        "re-review-prompt.md",
+        "references/batching.md",
+        "references/branch-guard.md",
+        "references/cannot-verify.md",
+        "references/final-review.md",
+        "references/fix-loop.md",
+        "references/handling-reports.md",
+        "references/preflight.md",
+        "references/resuming.md",
+        "task-reviewer-prompt.md"
+      ],
+      "excluded": [
+        "scripts/review-package",
+        "scripts/sdd-repo",
+        "scripts/sdd-workspace",
+        "scripts/task-brief"
+      ],
+      "dest": "skills/obra-superpowers/subagent-driven-development"
+    },
+    {
+      "skill": "systematic-debugging",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/systematic-debugging",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "condition-based-waiting.md",
+        "defense-in-depth.md",
+        "root-cause-tracing.md"
+      ],
+      "excluded": [
+        "condition-based-waiting-example.ts",
+        "find-polluter.sh"
+      ],
+      "dest": "skills/obra-superpowers/systematic-debugging"
+    },
+    {
+      "skill": "test-driven-development",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/test-driven-development",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "writing-good-tests.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/test-driven-development"
+    },
+    {
+      "skill": "using-git-worktrees",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/using-git-worktrees",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/using-git-worktrees"
+    },
+    {
+      "skill": "using-superpowers",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/using-superpowers",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/antigravity-tools.md",
+        "references/claude-code-tools.md",
+        "references/codex-tools.md",
+        "references/gemini-tools.md",
+        "references/hermes-tools.md",
+        "references/muse-tools.md",
+        "references/pi-tools.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/using-superpowers"
+    },
+    {
+      "skill": "verification-before-completion",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/verification-before-completion",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/verification-before-completion"
+    },
+    {
+      "skill": "writing-plans",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/writing-plans",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/obra-superpowers/writing-plans"
+    },
+    {
+      "skill": "writing-skills",
+      "source_repo": "obra/superpowers",
+      "source_path": "skills/writing-skills",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/CLAUDE_MD_TESTING.md",
+        "references/anthropic-best-practices.md",
+        "references/bulletproofing.md",
+        "references/discovery.md",
+        "references/flowcharts.md",
+        "references/persuasion-principles.md",
+        "references/testing-skills-with-subagents.md"
+      ],
+      "excluded": [
+        "references/graphviz-conventions.dot",
+        "render-graphs.js"
+      ],
+      "dest": "skills/obra-superpowers/writing-skills"
+    },
+    {
+      "skill": "gsap-core",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-core",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-core"
+    },
+    {
+      "skill": "gsap-frameworks",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-frameworks",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-frameworks"
+    },
+    {
+      "skill": "gsap-performance",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-performance",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-performance"
+    },
+    {
+      "skill": "gsap-plugins",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-plugins",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-plugins"
+    },
+    {
+      "skill": "gsap-react",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-react",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-react"
+    },
+    {
+      "skill": "gsap-scrolltrigger",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-scrolltrigger",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-scrolltrigger"
+    },
+    {
+      "skill": "gsap-timeline",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-timeline",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-timeline"
+    },
+    {
+      "skill": "gsap-utils",
+      "source_repo": "greensock/gsap-skills",
+      "source_path": "skills/gsap-utils",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md"
+      ],
+      "excluded": [],
+      "dest": "skills/greensock-gsap/gsap-utils"
+    },
+    {
+      "skill": "ab-testing",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/ab-testing",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/sample-size-guide.md",
+        "references/test-templates.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/ab-testing"
+    },
+    {
+      "skill": "ad-creative",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/ad-creative",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/awareness-headlines.md",
+        "references/creative-review-page.md",
+        "references/creative-roadmap.md",
+        "references/generative-tools.md",
+        "references/hook-system.md",
+        "references/imessage-video-ads.md",
+        "references/meta-creative-formats.md",
+        "references/motion-video-ads.md",
+        "references/platform-specs.md",
+        "references/short-form-video-specs.md",
+        "references/static-ad-templates.md"
+      ],
+      "excluded": [
+        "assets/creative-review-template.html",
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/ad-creative"
+    },
+    {
+      "skill": "ads",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/ads",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/abm-playbook.md",
+        "references/ad-copy-templates.md",
+        "references/audience-targeting.md",
+        "references/audit-guardrails.md",
+        "references/b2b-paid-playbook.md",
+        "references/chatgpt-ads.md",
+        "references/creative-research-automation.md",
+        "references/google-ads-audit-checklist.md",
+        "references/google-search-playbook.md",
+        "references/linkedin-b2b-playbook.md",
+        "references/meta-andromeda-playbook.md",
+        "references/meta-decision-system.md",
+        "references/operating-check.md",
+        "references/payback-period.md",
+        "references/platform-setup-checklists.md",
+        "references/reading-google-ads-data.md",
+        "references/rsa-output-spec.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/ads"
+    },
+    {
+      "skill": "ai-seo",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/ai-seo",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/agent-defaults.md",
+        "references/agent-readiness.md",
+        "references/ai-attribution.md",
+        "references/answer-accuracy.md",
+        "references/citations-vs-recommendations.md",
+        "references/content-patterns.md",
+        "references/content-types.md",
+        "references/fact-consistency.md",
+        "references/format-volatility.md",
+        "references/how-ai-search-works.md",
+        "references/linkedin-ai-citations.md",
+        "references/multilingual-and-commerce.md",
+        "references/okf.md",
+        "references/platform-ranking-factors.md",
+        "references/positioning-and-consensus.md",
+        "references/prompt-portfolio.md",
+        "references/youtube-ai-citations.md"
+      ],
+      "excluded": [
+        "evals/evals.json",
+        "scripts/check-ai-crawlers.mjs"
+      ],
+      "dest": "skills/coreyhaines31-marketing/ai-seo"
+    },
+    {
+      "skill": "analytics",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/analytics",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/event-library.md",
+        "references/ga4-implementation.md",
+        "references/gtm-implementation.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/analytics"
+    },
+    {
+      "skill": "aso",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/aso",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/apple-specs.md",
+        "references/benchmarks.md",
+        "references/google-play-specs.md",
+        "references/report-template.md",
+        "references/scoring-criteria.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/aso"
+    },
+    {
+      "skill": "attribution",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/attribution",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/attribution-models.md",
+        "references/by-business-type.md",
+        "references/demo-attribution.md",
+        "references/first-party-tracking.md",
+        "references/measurement-paradigms.md",
+        "references/pause-test.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/attribution"
+    },
+    {
+      "skill": "churn-prevention",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/churn-prevention",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/cancel-flow-patterns.md",
+        "references/dunning-playbook.md",
+        "references/retention-math.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/churn-prevention"
+    },
+    {
+      "skill": "co-marketing",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/co-marketing",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/partnership-types.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/co-marketing"
+    },
+    {
+      "skill": "cold-email",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/cold-email",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/benchmarks.md",
+        "references/deliverability.md",
+        "references/experiment-design.md",
+        "references/follow-up-sequences.md",
+        "references/frameworks.md",
+        "references/linkedin-outreach.md",
+        "references/multichannel-cadence.md",
+        "references/outbound-plays.md",
+        "references/personalization.md",
+        "references/readout-and-sample-size.md",
+        "references/reply-handling.md",
+        "references/sending-ops.md",
+        "references/subject-lines.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/cold-email"
+    },
+    {
+      "skill": "community-marketing",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/community-marketing",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/community-models.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/community-marketing"
+    },
+    {
+      "skill": "competitor-profiling",
+      "source_repo": "coreyhaines31/marketingskills",
+      "source_path": "skills/competitor-profiling",
+      "licence": "MIT",
+      "files": [
+        "SKILL.md",
+        "references/templates.md",
+        "references/tool-reference.md"
+      ],
+      "excluded": [
+        "evals/evals.json"
+      ],
+      "dest": "skills/coreyhaines31-marketing/competitor-profiling"
+    }
+  ]
+}
